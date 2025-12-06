@@ -1,0 +1,17 @@
+# Ignore ESP-IDF build output
+/master/build/
+/slave/build/
+
+# Ignore sdkconfig backup
+/master/sdkconfig.old
+/slave/sdkconfig.old
+
+# VS Code settings
+.vscode/
+
+# CLion / JetBrains IDE settings
+.idea/
+
+# Mac / Linux / Windows system files
+.DS_Store
+Thumbs.db
